@@ -1,0 +1,10 @@
+{
+  "adminPasswordHash": "IbzzXyszz",
+  "tokens": {
+    "813eb43e69b65acf29e170a6d540b136f668ed205507a939bbef4610679b7ed1": {
+      "label": "IbzzXyszz",
+      "active": true,
+      "expiresAt": null
+    }
+  }
+}
