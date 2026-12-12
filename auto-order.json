@@ -2,7 +2,17 @@
   "adminPasswordHash": "IbzzXyszz",
   "tokens": {
     "813eb43e69b65acf29e170a6d540b136f668ed205507a939bbef4610679b7ed1": {
-      "label": "IbzzXyszz",
+      "label": "IbzzXyszz - AutoOrder",
+      "active": true,
+      "expiresAt": null
+    },
+    "7b93bdd7eb023721ee556882105dba92805771ca911e86747070ef738152cb88": {
+      "label": "Budi - AutoOrder",
+      "active": true,
+      "expiresAt": "2026-12-25T23:59:59Z"
+    },
+    "123456789:AAH-token-bot-polos": {
+      "label": "Ibzz - tess",
       "active": true,
       "expiresAt": null
     }
